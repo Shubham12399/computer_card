@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Project - Pratice Purpose</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+        .bricolage-grotesque-semibold,
+        * {
+            font-family: "Bricolage Grotesque", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: 600;
+            font-style: normal;
+            font-variation-settings:
+                "wdth" 100;
+        }
+
+        :root {
+            --border-weight: 2px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .section {
+            padding: 4rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100dvh;
+        }
+
+        @media (max-width: 600px){
+            .section {
+                padding-inline: 2rem;
+            }
+        }
+
+        .section:nth-child(1) {
+            background: #ffeb99;
+        }
+
+        .section:nth-child(1) {
+            background: #b0f3bf;
+        }
+
+        .section .prod_card {
+            max-width: 340px;
+            width: 100%;
+            aspect-ratio: 2/1;
+            padding: 0.75rem;
+            border: var(--border-weight) solid black;
+            background-color: #a6f7b2;
+            transition: transform 0.3s ease;
+
+        }
+
+        .section .prod_card:hover {
+            transform: scale(1.1) rotateZ(4deg);
+        }
+
+        .section .prod_card:hover img {
+            transform: scale(1.1) rotateZ(8deg);
+        }
+
+        .prod_img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border: var(--border-weight) solid black;
+            transition: transform 0.3s ease;
+        }
+
+        .prod_details {
+            margin-top: 0.5rem;
+        }
+
+        .prod_details h3 {
+            font-size: 24px;
+            font-weight: 800;
+        }
+
+        .prod_details .prod_desc {
+            padding: 1rem;
+            background-color: #a4d9fc;
+            text-align: center;
+            margin-block: 0.75em;
+            border: var(--border-weight) solid black;
+        }
+
+        .prod_price_action {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 0.75rem;
+        }
+
+        .prod_price_action>div,
+        .prod_price_action>button {
+            padding: 0.75rem;
+            text-align: center;
+            font-size: 1rem;
+            border: var(--border-weight) solid black;
+        }
+
+        .prod_price_action button {
+            cursor: pointer;
+            box-shadow: none;
+        }
+
+        .prod_price_action .prod_price {
+            background-color: #42c7d9;
+        }
+
+        .prod_price_action .prod_action {
+            text-transform: uppercase;
+            background-color: #db72f5;
+            transition: transform 0.3s ease;
+        }
+
+        .prod_price_action .prod_action:hover {
+            transform: scale(1.1) rotateZ(8deg);
+        }
+
+        .prod_price_action .prod_action:active {
+            transform: scale(0.94) rotateZ(0deg);
+        }
+
+
+        /* Fan css */
+        .fan {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 2px solid black;
+            padding-top: 0rem;
+        }
+
+        .fan img {
+            position: absolute;
+        }
+
+        .fan img#structure {
+            width: 368px;
+            margin-top: -2rem;
+        }
+
+        .fan img#blade {
+            top: -230px;
+            z-index: 1;
+            width: 252px;
+            aspect-ratio: 1;
+            animation: spinblade 20s infinite;
+            transform-origin: 125px 136px;
+            animation-timing-function: linear;
+        }
+
+        .fan img#guard {
+            top: -251px;
+            width: 323px;
+            aspect-ratio: 1;
+            z-index: 2;
+        }
+
+        @keyframes spinblade {
+
+            /* Start very slowly */
+            0% {
+                transform: rotate(0deg);
+            }
+
+            1% {
+                transform: rotate(500deg);
+            }
+
+            2% {
+                transform: rotate(1000deg);
+            }
+
+            4% {
+                transform: rotate(1500deg);
+            }
+
+            6% {
+                transform: rotate(2000deg);
+            }
+
+            8% {
+                transform: rotate(2500deg);
+            }
+
+            10% {
+                transform: rotate(2700deg);
+            }
+
+            /* Constant fast speed */
+            20% {
+                transform: rotate(3000deg);
+            }
+
+            30% {
+                transform: rotate(5000deg);
+            }
+
+            40% {
+                transform: rotate(7000deg);
+            }
+
+            50% {
+                transform: rotate(9000deg);
+            }
+
+            60% {
+                transform: rotate(11000deg);
+            }
+
+            70% {
+                transform: rotate(13000deg);
+            }
+
+            80% {
+                transform: rotate(15000deg);
+            }
+
+            90% {
+                transform: rotate(17000deg);
+            }
+
+            100% {
+                transform: rotate(19000deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main>
+        <section class="section">
+            <!-- Card of an electronic item -->
+            <div class="prod_card">
+                <!--Poduct Image -->
+                <div class="prod_img">
+                    <img src="https://winblogs.thesourcemediaassets.com/sites/2/2016/09/Dell-XPS-1.jpg" />
+                </div>
+                <!-- Product details -->
+                <div class="prod_details">
+                    <h3>HP Notebook Laptop</h3>
+                    <div class="prod_desc">
+                        <p>This is good Laptop</p>
+                    </div>
+                    <div class="prod_price_action">
+                        <div class="prod_price">
+                            ₹44,999
+                        </div>
+                        <button class="prod_action">
+                            Buy Now
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Hot summer solution: my Fan 😂-->
+        <section class="section">
+            <div class="fan">
+                <img src="./fan_blade.png" id="blade" />
+                <img src="./fan_structure.png" id="structure" />
+                <img src="./fan_guard_net.png" id="guard" />
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
